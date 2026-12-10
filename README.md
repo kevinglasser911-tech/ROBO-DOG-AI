@@ -33,3 +33,6 @@ python3 app.py
 - [ ] ROS 2, походка, навигация, Home Assistant
 
 Не подключайте двигатели к диагностическому прототипу.
+
+## Интерактивное демо V0.2
+[Исходник автономной HTML-демонстрации](docs/index.html). Скачайте и откройте в браузере или включите GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. После публикации: https://kevinglasser911-tech.github.io/ROBO-DOG-AI/ . Движение, заряд, зрение и ответы имитационные; физическое управление отсутствует.
